@@ -1,0 +1,8 @@
+/dist/
+/terraform-provider-cotto
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
+.env
+.DS_Store
